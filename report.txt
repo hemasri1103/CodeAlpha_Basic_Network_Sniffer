@@ -1,0 +1,30 @@
+PROJECT REPORT
+
+Project Title:
+Basic Network Sniffer
+
+Objective:
+The objective of this project is to capture live network packets and analyze network traffic using Python.
+
+Tools Used:
+- Python 3.14.6
+- Scapy 2.7.0
+- Npcap
+- Visual Studio Code
+
+Description:
+This project captures live network packets and displays information such as source IP address, destination IP address, protocol, and packet payload. It helps understand how data travels through a network and demonstrates the basics of packet analysis.
+
+Features:
+- Captures live network packets
+- Displays source and destination IP addresses
+- Displays protocol details
+- Displays packet payload
+- Easy to understand and use
+
+Outcome:
+Outcome:
+The project was successfully implemented and tested. It captured live network packets and displayed the source IP address, destination IP address, protocol, and payload correctly.
+
+Author:
+Hema Sri
