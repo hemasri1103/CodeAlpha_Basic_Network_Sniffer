@@ -23,4 +23,4 @@ This project is a basic network packet sniffer developed using Python and Scapy.
    python sniffer.py
 
 ## Author
-Hema Sri
+HemaSri
